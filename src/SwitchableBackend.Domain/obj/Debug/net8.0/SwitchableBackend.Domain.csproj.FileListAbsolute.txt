@@ -1,0 +1,11 @@
+C:\Users\User\Downloads\SwitchableBackendStarter\src\SwitchableBackend.Domain\bin\Debug\net8.0\SwitchableBackend.Domain.deps.json
+C:\Users\User\Downloads\SwitchableBackendStarter\src\SwitchableBackend.Domain\bin\Debug\net8.0\SwitchableBackend.Domain.dll
+C:\Users\User\Downloads\SwitchableBackendStarter\src\SwitchableBackend.Domain\bin\Debug\net8.0\SwitchableBackend.Domain.pdb
+C:\Users\User\Downloads\SwitchableBackendStarter\src\SwitchableBackend.Domain\obj\Debug\net8.0\SwitchableBackend.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Downloads\SwitchableBackendStarter\src\SwitchableBackend.Domain\obj\Debug\net8.0\SwitchableBackend.Domain.AssemblyInfoInputs.cache
+C:\Users\User\Downloads\SwitchableBackendStarter\src\SwitchableBackend.Domain\obj\Debug\net8.0\SwitchableBackend.Domain.AssemblyInfo.cs
+C:\Users\User\Downloads\SwitchableBackendStarter\src\SwitchableBackend.Domain\obj\Debug\net8.0\SwitchableBackend.Domain.csproj.CoreCompileInputs.cache
+C:\Users\User\Downloads\SwitchableBackendStarter\src\SwitchableBackend.Domain\obj\Debug\net8.0\SwitchableBackend.Domain.dll
+C:\Users\User\Downloads\SwitchableBackendStarter\src\SwitchableBackend.Domain\obj\Debug\net8.0\refint\SwitchableBackend.Domain.dll
+C:\Users\User\Downloads\SwitchableBackendStarter\src\SwitchableBackend.Domain\obj\Debug\net8.0\SwitchableBackend.Domain.pdb
+C:\Users\User\Downloads\SwitchableBackendStarter\src\SwitchableBackend.Domain\obj\Debug\net8.0\ref\SwitchableBackend.Domain.dll

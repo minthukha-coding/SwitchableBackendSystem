@@ -1,0 +1,15 @@
+C:\Users\User\Downloads\SwitchableBackendStarter\src\SwitchableBackend.Application\bin\Debug\net8.0\SwitchableBackend.Application.deps.json
+C:\Users\User\Downloads\SwitchableBackendStarter\src\SwitchableBackend.Application\bin\Debug\net8.0\SwitchableBackend.Application.dll
+C:\Users\User\Downloads\SwitchableBackendStarter\src\SwitchableBackend.Application\bin\Debug\net8.0\SwitchableBackend.Application.pdb
+C:\Users\User\Downloads\SwitchableBackendStarter\src\SwitchableBackend.Application\bin\Debug\net8.0\SwitchableBackend.Domain.dll
+C:\Users\User\Downloads\SwitchableBackendStarter\src\SwitchableBackend.Application\bin\Debug\net8.0\SwitchableBackend.Domain.pdb
+C:\Users\User\Downloads\SwitchableBackendStarter\src\SwitchableBackend.Application\obj\Debug\net8.0\SwitchableBackend.Application.csproj.AssemblyReference.cache
+C:\Users\User\Downloads\SwitchableBackendStarter\src\SwitchableBackend.Application\obj\Debug\net8.0\SwitchableBackend.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Downloads\SwitchableBackendStarter\src\SwitchableBackend.Application\obj\Debug\net8.0\SwitchableBackend.Application.AssemblyInfoInputs.cache
+C:\Users\User\Downloads\SwitchableBackendStarter\src\SwitchableBackend.Application\obj\Debug\net8.0\SwitchableBackend.Application.AssemblyInfo.cs
+C:\Users\User\Downloads\SwitchableBackendStarter\src\SwitchableBackend.Application\obj\Debug\net8.0\SwitchableBackend.Application.csproj.CoreCompileInputs.cache
+C:\Users\User\Downloads\SwitchableBackendStarter\src\SwitchableBackend.Application\obj\Debug\net8.0\Switchab.3C62D749.Up2Date
+C:\Users\User\Downloads\SwitchableBackendStarter\src\SwitchableBackend.Application\obj\Debug\net8.0\SwitchableBackend.Application.dll
+C:\Users\User\Downloads\SwitchableBackendStarter\src\SwitchableBackend.Application\obj\Debug\net8.0\refint\SwitchableBackend.Application.dll
+C:\Users\User\Downloads\SwitchableBackendStarter\src\SwitchableBackend.Application\obj\Debug\net8.0\SwitchableBackend.Application.pdb
+C:\Users\User\Downloads\SwitchableBackendStarter\src\SwitchableBackend.Application\obj\Debug\net8.0\ref\SwitchableBackend.Application.dll

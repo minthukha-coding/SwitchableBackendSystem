@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "SwitchableBackend.Application/1.0.0": {
+        "dependencies": {
+          "SwitchableBackend.Domain": "1.0.0"
+        },
+        "runtime": {
+          "SwitchableBackend.Application.dll": {}
+        }
+      },
+      "SwitchableBackend.Domain/1.0.0": {
+        "runtime": {
+          "SwitchableBackend.Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "SwitchableBackend.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "SwitchableBackend.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

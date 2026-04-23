@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "H5yJMcVfEb5/RbAJTp527x5zwE2Yc+b+kvdjXfYDxI8=",
+  "Source": "SwitchableBackend.Api",
+  "BasePath": "_content/SwitchableBackend.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
